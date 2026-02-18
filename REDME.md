@@ -21,12 +21,10 @@ La Solución Soñada:** [Copia aquí la respuesta de la Pregunta 4]
 ▪ Requiere un recordatorio de cuando hay un pago pendiente .
 ▪ Se precisa diferenciar entre un pago que el usuario debe realizar y uno que le deben hacer a él.
 
-
 ### Requisitos Funcionales (Draft Técnico)
-
 
 RF-01: El sistema debe ingresar un nuevo gasto.
 RF-02: El sistema debe ingresar un nuevo ingreso.
-RF-03: El sistema debe calcular un balance con base a los gastos e ingresos .
-RF-03: El sistema debe calcular un balance con base a los gastos e ingresos .
-RF-03: El sistema debe calcular un balance con base a los gastos e ingresos .
+RF-03: El sistema debe notificar cuando hay un pago pendiente .
+RF-04: El sistema debe clasificar los pagos como ingreso o egreso .
+RF-05: El sistema debe calcular un balance con base a los gastos e ingresos .
