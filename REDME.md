@@ -1,12 +1,24 @@
-Proyecto: [Nombre de tu Solución]
-1. El Problema (Discovery)
-•
-¿Qué duele?:** [Copia aquí la respuesta más impactante de la Pregunta 2]
-•
-Frecuencia:** [Pon el promedio de la Pregunta 3. Ej: Es un problema recurrente (4/5)]
-•
-La Solución Soñada:** [Copia aquí la respuesta de la Pregunta 4]
-2. Definición Funcional
+# Proyecto: ClariClash
+## 1. El Problema (Discovery)
+
+### • ¿Qué duele?:
+
+A la hora de salir con mis amigos ,es más fácil que una persona pague y luego le pasen ,pero cuando una sola persona paga varias cosas y el resto le pagan por distintos medios o en distintos momentos es un caos total llevar cuentas
+
+### • Frecuencia:
+
+Es un problema recurrente ,la mayor frecuencia es (4/5)
+
+![alt text](image.png)
+
+[Click aquí para ver en detalle !!](https://docs.google.com/forms/d/1VwqxYSHjuKev5ByGaD1pcwFUoGXIWFO6DWz6FYANhAQ/edit#responses)
+
+### • La Solución Soñada:
+
+Que me recuerde cuando y cuánto tengo que pagar teniendo en cuenta mis cuentas actuales
+
+## 2. Definición Funcional
+
 Historia de Usuario Principal (User Story)
 •
 La fórmula es: Como [ROL], quiero [ACCIÓN], para [BENEFICIO].
