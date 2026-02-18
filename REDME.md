@@ -19,20 +19,26 @@ Que me recuerde cuando y cuánto tengo que pagar teniendo en cuenta mis cuentas 
 
 ## 2. Definición Funcional
 
-Historia de Usuario Principal (User Story)
-•
-La fórmula es: Como [ROL], quiero [ACCIÓN], para [BENEFICIO].
-Ejemplo: "Como estudiante ocupado, quiero recibir una notificación push cuando un libro de la biblioteca esté disponible, para no tener que ir físicamente a revisar."
-Criterios de Aceptación (Definition of Done)
-Son las condiciones SI O SI para que el usuario acepte el software.
-▪
-El sistema debe funcionar en móviles (Responsive).
-▪
-El tiempo de carga debe ser menor a 2 segundos.
-▪
-El usuario debe recibir confirmación por correo electrónico.
-Requisitos Funcionales (Draft Técnico)
-Son las funciones que el sistema debe programar.
-RF-01: Módulo de Registro y Login (Autenticación).
-RF-02: Conexión con Base de Datos para guardar [Lo que sea que guarden].
-RF-03: [Alguna función específica, ej: Generación de PDF, Escaneo de QR, etc.]
+### Historia de Usuario Principal (User Story)
+
+• Como usuario quiero que llevar un registro de mis finanzas para saber cuando y cuanto tengo que pagar o recibir.
+
+### Criterios de Aceptación (Definition of Done)
+
+▪ Necesita un registro de todos los gastos.
+▪ Debe existir un registro de todos los ingresos.
+▪ Tiene que mostrarse un balance total de las finanzas .
+▪ Requiere un recordatorio de cuando hay un pago pendiente .
+▪ Se precisa diferenciar entre un pago que el usuario debe realizar y uno que le deben hacer a él.
+
+### Requisitos Funcionales (Draft Técnico)
+
+RF-01: El sistema debe ingresar un nuevo gasto.
+
+RF-02: El sistema debe ingresar un nuevo ingreso.
+
+RF-03: El sistema debe notificar cuando hay un pago pendiente .
+
+RF-04: El sistema debe clasificar los pagos como ingreso o egreso .
+
+RF-05: El sistema debe calcular un balance con base a los gastos e ingresos .
